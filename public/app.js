@@ -23,7 +23,7 @@ btnEnviar.addEventListener("click", () => {
     autor: autor.value
   }
 
-  fetch("/api/propuestas", {
+  fetch("/api/propuesta", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
